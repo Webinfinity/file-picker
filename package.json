@@ -110,5 +110,8 @@
     "webpack-hot-middleware": "2.26.1",
     "webpack-merge": "6.0.1"
   },
-  "packageManager": "yarn@4.6.0"
+  "packageManager": "yarn@4.6.0",
+  "resolutions": {
+    "webpack-dev-middleware": ">=7.4.6 <8.0.0"
+  }
 }
