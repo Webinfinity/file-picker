@@ -112,6 +112,8 @@
   },
   "packageManager": "yarn@4.6.0",
   "resolutions": {
-    "webpack-dev-middleware": ">=7.4.6 <8.0.0"
+    "webpack-dev-middleware": ">=7.4.6 <8.0.0",
+    "css-what@npm:^6.0.1": "npm:^8.1.0",
+    "css-what@npm:^7.0.0": "npm:^8.1.0"
   }
 }
